@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "xrplme": {
+      "type": "http",
+      "url": "https://api.xrplme.online/mcp",
+      "description": "Country policy, tax, visa and company-formation facts for 130 countries plus 528 source-verified deep records for 16 countries. Pay per call in USDC over x402 on Solana or Base."
+    }
+  }
+}
