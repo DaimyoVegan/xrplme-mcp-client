@@ -7,9 +7,8 @@
 
 Example clients and integration guides for the **XRPLME** MCP server — 130 countries of
 policy data, 528 source-verified deep records, and creative services an agent can buy
-per call: images, video, music, voiceover, dubbing, subtitles and 3D models. Payment is
-x402 in crypto — XRP or RLUSD on the XRP Ledger, USDC on Base and Solana, USDC or XLM on
-Stellar. No account, no API key, no invoice to approve.
+per call: images, video, music, voiceover, dubbing, subtitles and 3D models. Payment is x402 in crypto: USDC on Base and Solana, USDC or XLM on Stellar, and
+RLUSD (or the XRP equivalent) on the XRP Ledger for the four data feeds. No account, no API key, no invoice to approve.
 
 ---
 
