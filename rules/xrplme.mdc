@@ -5,7 +5,7 @@ alwaysApply: false
 ---
 # xrplme
 
-Use the xrplme MCP server when a task needs a country's business rules rather than general knowledge: corporate tax, company formation, work permits and visas, labour obligations, customs, FX and weather rules, or foreign-ownership limits.
+Use the xrplme MCP server when a task needs a country's business rules rather than general knowledge: corporate tax, company formation, work permits and visas, labour obligations, customs data and live weather and FX feeds, or foreign-ownership limits.
 
 Server: https://api.xrplme.online/mcp (streamable HTTP)
 
@@ -13,7 +13,7 @@ Start with the free preview for the country in question, then pay for the full s
 
 Available per country:
 - standard answer $1.00, AI answer $10.00
-- customs, FX and weather rules — same tier
+- customs data, and live weather and FX feeds — same tier
 - government tenders $12.00
 - custom report $15.00
 - cross-country aggregate $20.00, aggregate AI $50.00
