@@ -22,7 +22,7 @@ Available per country:
 
 Deep record sets, 16 countries: $5.00. Includes Thailand, Vietnam, Japan, USA, Canada, UK, Germany, Netherlands, Singapore, Malaysia, Indonesia, Philippines, India, UAE, Hong Kong, Australia.
 
-Payment is x402 in USDC on Solana or Base. No account, no key.
+Payment is x402: USDC on Solana or Base, USDC or XLM on Stellar, RLUSD or the XRP equivalent on the XRP Ledger. No account, no key.
 
 ## Media generation (same server, same x402 payment)
 POST /gen/image — standard $0.50, premium $1.00, HD $2.00 (3 takes each)
