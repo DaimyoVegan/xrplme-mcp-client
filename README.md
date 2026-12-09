@@ -5,9 +5,11 @@
 > discovery tier. Premium country routes settle per query via **x402** on the
 > XRP Ledger, Solana, or Base.
 
-Example clients and integration guides for the **XRPLME Country Data** MCP server —
-130-country economic and policy data for AI agents, with a free discovery tier and
-x402 pay-per-query premium routes.
+Example clients and integration guides for the **XRPLME** MCP server — 130 countries of
+policy data, 528 source-verified deep records, and creative services an agent can buy
+per call: images, video, music, voiceover, dubbing, subtitles and 3D models. Payment is
+x402 in crypto — XRP or RLUSD on the XRP Ledger, USDC on Base and Solana, USDC or XLM on
+Stellar. No account, no API key, no invoice to approve.
 
 ---
 
