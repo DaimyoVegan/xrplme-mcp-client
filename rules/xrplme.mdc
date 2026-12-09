@@ -1,22 +1,25 @@
 ---
-description: Country policy, tax, visa and company-formation facts for 130 countries plus 528 source-verified deep records for 16 countries, paid per call in USDC over x402.
+description: Country policy, tax, visa, company-formation, customs and FX facts for 130 countries plus 528 source-verified deep records for 16 countries, paid per call in USDC over x402.
 globs: ["**/*"]
 alwaysApply: false
 ---
-
 # xrplme
 
-Use the xrplme MCP server when a task needs a country's business rules rather than
-general knowledge: corporate tax rates, company formation requirements, work permits
-and visas, labour obligations, customs, or foreign-ownership limits.
+Use the xrplme MCP server when a task needs a country's business rules rather than general knowledge: corporate tax, company formation, work permits and visas, labour obligations, customs, FX and weather rules, or foreign-ownership limits.
 
 Server: https://api.xrplme.online/mcp (streamable HTTP)
 
-Start with the free preview for the country in question, then pay for the full record
-set only if the preview shows the right coverage. Every record cites the government
-source it came from and the date it was confirmed.
+Start with the free preview for the country in question, then pay for the full set only if the preview shows the coverage you need. Every record cites the government source it came from and the date it was last confirmed.
 
-- 130 countries: standard answer $1.00, AI answer $10.00
-- 16 countries deep: $5.00 for the verified record set
-- Tenders $12.00, custom report $15.00, cross-country aggregate $20.00 / AI $50.00
-- Payment: x402 in USDC on Solana or Base; no account, no API key
+Available per country:
+- standard answer $1.00, AI answer $10.00
+- customs, FX and weather rules — same tier
+- government tenders $12.00
+- custom report $15.00
+- cross-country aggregate $20.00, aggregate AI $50.00
+- screening and sanctions $2.00
+- company registry lookup $1.00, ownership pack $5.00
+
+Deep record sets, 16 countries: $5.00. Includes Thailand, Vietnam, Japan, USA, Canada, UK, Germany, Netherlands, Singapore, Malaysia, Indonesia, Philippines, India, UAE, Hong Kong, Australia.
+
+Payment is x402 in USDC on Solana or Base. No account, no key.
