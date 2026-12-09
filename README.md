@@ -251,3 +251,28 @@ attribution requirements; consult the `source_url` on each record.
 - Website: https://xrplme.online
 - Developers: https://xrplme.online/developers
 - Issues: use this repository's issue tracker
+## Creative services (same host, same x402 payment)
+GET  /gen/prices      live tier list, always the source of truth
+POST /gen/image       images, music, voiceover, dub, pixelate, 3D
+POST /gen/video       cinema clips
+GET  /gen/job/{id}    job status and result
+GET  /gen/file/{id}   the delivered file
+
+| tier | what you get | price |
+|---|---|---|
+| image_standard | 1536x1536, 3 takes | $0.50 |
+| image_premium | 1024x1024, 3 takes | $1.00 |
+| image_hd | 2752x1536, 3 takes | $2.00 |
+| video_clip | 5s 1080p | $2.50 |
+| video_clip_10 | 10s 1080p | $4.00 |
+| video_audio | 8s 720p with sound | $4.00 |
+| music_30 | instrumental bed, up to 3 min | $1.50 |
+| voice_over | 91 voices, 16 languages, up to 1,000 chars | $1.00 |
+| dub | multi-voice script to one audio file | $1.50 |
+| image_pixelate | your image, 3-48px blocks | $0.50 |
+| model_3d_quick | glb, 24h link | $1.00 |
+| model_3d_hero | glb PBR, 24h link | $5.00 |
+| model_3d_detail | glb 2K texture, 24h link | $7.00 |
+
+Rails: XRP and RLUSD on XRPL, USDC on Base and Solana, USDC and XLM on Stellar.
+Voice list: GET https://xrplme.online/api/v1/voices (91 voices, 16 languages).
