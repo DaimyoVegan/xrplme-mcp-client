@@ -273,6 +273,7 @@ GET  /gen/file/{id}   the delivered file
 | model_3d_quick | glb, 24h link | $1.00 |
 | model_3d_hero | glb PBR, 24h link | $5.00 |
 | model_3d_detail | glb 2K texture, 24h link | $7.00 |
+| subtitle_std | SRT + VTT from an audio or video URL, up to 20 min | $1.00 |
 
 Rails: XRP and RLUSD on XRPL, USDC on Base and Solana, USDC and XLM on Stellar.
 Voice list: GET https://xrplme.online/api/v1/voices (91 voices, 16 languages).
