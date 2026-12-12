@@ -3,7 +3,7 @@
     "xrplme": {
       "type": "http",
       "url": "https://api.xrplme.online/mcp",
-      "description": "Country policy, tax, visa and company-formation facts for 130 countries plus 528 source-verified deep records for 16 countries. Pay per call in USDC over x402 on Solana or Base."
+      "description": "Country policy data for 130 countries, 16 deep record sets, customs, FX, weather, tenders, US contracts, sanctions screening, company and ownership data. Pay per call in XRP or RLUSD on the XRP Ledger, USDC on Solana or Base."
     }
   }
 }

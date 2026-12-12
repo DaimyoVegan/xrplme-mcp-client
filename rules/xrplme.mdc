@@ -1,5 +1,5 @@
 ---
-description: AI-agent payments in crypto for country policy data (130 countries), 528 source-verified deep records, and creative services — image, video, music, voiceover, dubbing, subtitles, 3D — paid per call over x402.
+description: AI-agent payments in crypto for country policy data (130 countries), 16 deep record sets (528 source-verified records), and creative services — image, video, music, voiceover, dubbing, subtitles, 3D — paid per call over x402.
 globs: ["**/*"]
 alwaysApply: false
 ---
@@ -9,18 +9,17 @@ Use the xrplme MCP server when a task needs a country's business rules rather th
 
 Server: https://api.xrplme.online/mcp (streamable HTTP)
 
-Start with the free preview for the country in question, then pay for the full set only if the preview shows the coverage you need. Every record cites the government source it came from and the date it was last confirmed.
+Every record cites the government source it came from and the date it was last confirmed. A country with no deep record set answers 404 before any charge, so asking never costs you.
 
 Available per country:
 - standard answer $1.00, AI answer $10.00
-- customs data, and live weather and FX feeds — same tier
-- government tenders $12.00
+- customs and tariff data, FX, weather, tenders and US federal contracts — $1.00 each
 - custom report $15.00
 - cross-country aggregate $20.00, aggregate AI $50.00
 - screening and sanctions $2.00
 - company registry lookup $1.00, ownership pack $5.00
 
-Deep record sets, 16 countries: $5.00. Includes Thailand, Vietnam, Japan, USA, Canada, UK, Germany, Netherlands, Singapore, Malaysia, Indonesia, Philippines, India, UAE, Hong Kong, Australia.
+Deep record sets, 16 countries: $7.00. Includes Thailand, Vietnam, Japan, USA, Canada, UK, Germany, Netherlands, Singapore, Malaysia, Indonesia, Philippines, India, UAE, Hong Kong, Australia.
 
 Payment is x402: USDC on Solana or Base, USDC or XLM on Stellar, RLUSD or the XRP equivalent on the XRP Ledger. No account, no key.
 
